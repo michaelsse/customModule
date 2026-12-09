@@ -1,0 +1,32 @@
+.mdc-button {
+	&:hover {
+		text-decoration: none;
+		.hathitrust svg g {
+			fill: var(--sys-outline);
+		}
+	}
+	.mat-icon {
+		&.icon-align-middle {
+			vertical-align: middle;
+			svg path {
+				fill: var(--sys-outline);
+			}
+		}
+		&.hathitrust {
+			svg g path {
+				fill: inherit;
+			}
+		}
+	}
+	&.quicklink-button {
+		border-radius: 0.3125rem;
+		border: 1px solid var(--sys-primary);
+		padding-left: 1rem;
+		padding-right: 1rem;
+		margin-top: 0.25rem;
+		height: 32px;
+		line-height: 32px;
+	}
+}
+
+
